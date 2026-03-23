@@ -1,0 +1,45 @@
+body {
+    font-family: arial;}
+
+.topo {
+    border: 1px solid black;
+    padding: 10px;}
+
+.topo button {
+    float: right;}
+
+.menu {
+    border: 1px solid black;
+    margin-top: 5px;}
+
+.menu button {
+    margin: 5px;}
+
+.destaque {
+    border: 1px solid black;
+    margin-top: 10px;
+    text-align: center;}
+
+.destaque img {
+    width: 100%;}
+
+.noticias {
+    margin-top: 10px;}
+
+.caixa {
+    display: inline-block;
+    border: 1px solid black;
+    width: 110px;
+    margin: 5px;
+    text-align: center;}
+
+.caixa img {
+    width: 100%;}
+
+.mais {
+    border: 1px solid black;
+    margin-top: 10px;}
+
+.rodape {
+    border: 1px solid black;
+    margin-top: 10px;}
